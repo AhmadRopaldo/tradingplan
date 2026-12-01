@@ -1,0 +1,8 @@
+{
+  "name": "TradeSpace AI",
+  "description": "Professional dark-mode financial trading terminal, personal trading journal, AI market analyst, and automated reporting workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
